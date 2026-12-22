@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nukatoti Shiney — Web Developer & CS Student</title>
+
+  <!-- Google Fonts: Elegant Serif + Clean Geometric Sans-Serif -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,400;1,500&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <a href="#home" class="brand">Nukatoti Shiney</a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#research">Research &amp; AI</a>
+      <a href="#services">Services</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact" class="nav-cta">Get in Touch</a>
+    </nav>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle Menu">
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-glow"></div>
+
+    <div class="hero-container">
+      <div class="accolade-badge">
+        <span>✦ Computer Science Engineering • Year 3 • NRIIT</span>
+      </div>
+
+      <h1 class="hero-title">
+        <span class="sans-line">Hi, I'm Shiney</span>
+        <span class="serif-line">Web Developer</span>
+      </h1>
+
+      <div class="hero-grid">
+        <!-- Left Status Pill -->
+        <div class="hero-left">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            <span>Available for internships &amp; opportunities</span>
+          </div>
+          <p class="hero-trust">
+            <strong>3rd Year CSE</strong> at NRI Institute of Technology<br />
+            Roll No. 24KN1A05EC
+          </p>
+        </div>
+
+        <!-- Center Portrait -->
+        <div class="hero-portrait-wrap">
+          <div class="portrait-frame">
+            <img
+              src="profile.jpg"
+              alt="Portrait of Nukatoti Shiney"
+              class="portrait-img"
+              onerror="this.src='https://placehold.co/420x520/eef5e6/0f1115?text=NS'"
+            />
+          </div>
+        </div>
+
+        <!-- Right Intro & CTA -->
+        <div class="hero-right">
+          <p class="hero-desc">
+            Third-year Computer Science Engineering student passionate about
+            Python programming, Web Development, Artificial Intelligence, Cloud
+            Computing, and IoT.
+          </p>
+          <a href="#contact" class="btn-dark">
+            <span>→ Get in Touch</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Subtle Tech Stack Strip -->
+      <div class="tech-strip">
+        <span>Python</span>
+        <span>Web Development</span>
+        <span>Data Structures</span>
+        <span>AI Tools</span>
+        <span>AWS Cloud</span>
+        <span>IoT</span>
+        <span>Git &amp; GitHub</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- About & Process Section -->
+  <section class="section about-section" id="about">
+    <div class="container">
+      <p class="eyebrow">Hello!</p>
+      <h2 class="statement-heading">
+        Blending engineering logic, Python development, and modern web
+        solutions to <span>craft experiences that solve real problems</span>
+      </h2>
+
+      <div class="glass-card bio-card reveal">
+        <p>
+          I am a third-year Computer Science Engineering student passionate
+          about technology and software development. I have an interest in
+          Python programming, Artificial Intelligence, Cloud Computing, and IoT.
+          I enjoy learning new technologies, solving problems, and developing
+          practical projects. I am eager to gain industry experience, enhance my
+          technical skills, and contribute to innovative solutions with the goal
+          of building a successful career in the IT industry.
+        </p>
+      </div>
+
+      <p class="eyebrow sub-eyebrow">/ How I Work</p>
+      <h3 class="section-title">Here’s my approach</h3>
+
+      <div class="steps-grid">
+        <div class="step-card reveal">
+          <span class="step-num">01</span>
+          <h4>Learn &amp; Ideate</h4>
+          <p>
+            Analyzing problems, practicing Data Structures &amp; Algorithms, and
+            structuring clean backend and application logic.
+          </p>
+        </div>
+
+        <div class="step-card step-card-offset reveal">
+          <span class="step-num">02</span>
+          <h4>Develop &amp; Refine</h4>
+          <p>
+            Building responsive web interfaces, Python scripts, and exploring
+            AI, AWS Cloud, and IoT integrations.
+          </p>
+        </div>
+
+        <div class="step-card reveal">
+          <span class="step-num">03</span>
+          <h4>Deploy &amp; Collaborate</h4>
+          <p>
+            Managing code with Git &amp; GitHub, documenting technical research,
+            and collaborating effectively in team environments.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience & Education Section -->
+  <section class="section experience-section" id="experience">
+    <div class="container">
+      <p class="eyebrow">/ Journey</p>
+      <h2 class="section-title">Experience &amp; Education</h2>
+
+      <div class="timeline-grid">
+        <!-- Internship Column -->
+        <div class="glass-card timeline-block reveal">
+          <span class="block-label">Internship Experience</span>
+          <div class="timeline-item active-item">
+            <div class="timeline-meta">
+              <span class="badge-lime">Online Internship</span>
+            </div>
+            <h3>Machine Learning with Python</h3>
+            <p class="institution">Embrizon Technologies</p>
+            <p class="item-desc">
+              Gained hands-on exposure to Machine Learning fundamentals using
+              Python, data handling, and building foundational predictive models.
+            </p>
+          </div>
+        </div>
+
+        <!-- Education Column -->
+        <div class="glass-card timeline-block reveal">
+          <span class="block-label">Academic Background</span>
+
+          <div class="timeline-item">
+            <span class="year-tag">2024 – 2028</span>
+            <h3>B.Tech — Computer Science &amp; Engineering</h3>
+            <p class="institution">NRI Institute of Technology</p>
+            <p class="item-desc">Currently in 3rd Year (Ongoing).</p>
+          </div>
+
+          <div class="timeline-item">
+            <span class="year-tag">2022 – 2024</span>
+            <h3>Intermediate Education</h3>
+            <p class="institution">Narayana Junior College</p>
+          </div>
+
+          <div class="timeline-item">
+            <span class="year-tag">2021 – 2022</span>
+            <h3>10th Grade (Secondary Schooling)</h3>
+            <p class="institution">GNR High School</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Research & AI Section -->
+  <section class="section research-section" id="research">
+    <div class="container">
+      <p class="eyebrow">/ Publications &amp; Builds</p>
+      <h2 class="section-title">Research &amp; AI</h2>
+      <p class="section-subtitle">
+        A dedicated space for my AI experiments, academic work, and research
+        papers. Add your PDFs to a <code>papers/</code> folder and update the
+        links below whenever you're ready.
+      </p>
+
+      <!-- Filter Tabs -->
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="paper">Research Papers</button>
+        <button class="filter-btn" data-filter="ai">AI Projects</button>
+      </div>
+
+      <!-- Cards Grid -->
+      <div class="research-grid">
+        <!-- Research Paper Card 1 -->
+        <article class="glass-card research-card reveal" data-category="paper">
+          <div class="card-top">
+            <span class="badge-lime">Research Paper</span>
+            <span class="year-tag">2026</span>
+          </div>
+          <h3>[Add Your Research Paper Title Here]</h3>
+          <p class="item-desc">
+            Replace this with a 2–3 line abstract summarizing the problem you
+            studied, your methodology, and your key findings.
+          </p>
+          <div class="pill-group card-tags">
+            <span class="pill">AI / ML</span>
+            <span class="pill">Research</span>
+          </div>
+          <div class="card-actions">
+            <a href="papers/your-paper.pdf" target="_blank" rel="noopener noreferrer" class="btn-outline">
+              Read Paper (PDF) ↗
+            </a>
+          </div>
+        </article>
+
+        <!-- AI Project Card 1 -->
+        <article class="glass-card research-card reveal" data-category="ai">
+          <div class="card-top">
+            <span class="badge-dark">AI Project</span>
+            <span class="year-tag">2026</span>
+          </div>
+          <h3>[Add Your AI Project Title Here]</h3>
+          <p class="item-desc">
+            Replace this with a brief description of your AI or Python model,
+            the dataset/tools used, and what problem it solves.
+          </p>
+          <div class="pill-group card-tags">
+            <span class="pill">Python</span>
+            <span class="pill">Machine Learning</span>
+          </div>
+          <div class="card-actions">
+            <a
+              href="https://github.com/shineynukatoti15"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-outline"
+            >
+              View Code on GitHub ↗
+            </a>
+          </div>
+        </article>
+
+        <!-- Extra Project / Paper Slot -->
+        <article class="glass-card research-card reveal" data-category="paper">
+          <div class="card-top">
+            <span class="badge-lime">Research / Case Study</span>
+            <span class="year-tag">Upcoming</span>
+          </div>
+          <h3>[Add Next Paper or Project]</h3>
+          <p class="item-desc">
+            Duplicate this card block in <code>index.html</code> anytime you
+            want to publish another paper, report, or AI experiment.
+          </p>
+          <div class="pill-group card-tags">
+            <span class="pill">Data Analysis</span>
+            <span class="pill">Documentation</span>
+          </div>
+          <div class="card-actions">
+            <a
+              href="https://github.com/shineynukatoti15"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-outline"
+            >
+              Explore GitHub ↗
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="section services-section" id="services">
+    <div class="container">
+      <p class="eyebrow">/ What I Offer</p>
+      <h2 class="section-title">Services &amp; Focus Areas</h2>
+
+      <div class="services-grid">
+        <div class="glass-card service-card reveal">
+          <div class="service-icon">01</div>
+          <h3>Web Development</h3>
+          <p>
+            Designing and building clean, modern, and responsive websites with
+            structured HTML, CSS, JavaScript, and user-friendly layouts.
+          </p>
+        </div>
+
+        <div class="glass-card service-card reveal">
+          <div class="service-icon">02</div>
+          <h3>Python &amp; Backend Basics</h3>
+          <p>
+            Writing Python scripts, practicing algorithmic problem-solving, and
+            developing foundational backend logic for web applications.
+          </p>
+        </div>
+
+        <div class="glass-card service-card reveal">
+          <div class="service-icon">03</div>
+          <h3>AI, Cloud &amp; IoT Exploration</h3>
+          <p>
+            Learning and experimenting with AI tools, AWS cloud fundamentals,
+            and IoT / embedded system concepts for practical solutions.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="section skills-section" id="skills">
+    <div class="container">
+      <p class="eyebrow">/ Toolkit</p>
+      <h2 class="section-title">Skills &amp; Areas of Interest</h2>
+      <p class="skills-note">
+        * Some areas listed below are actively developing skills as I continue
+        to grow through coursework, internships, and self-learning.
+      </p>
+
+      <div class="skills-wrapper">
+        <div class="glass-card skill-group reveal">
+          <h3>Technical Skills</h3>
+          <div class="pill-group">
+            <span class="pill">Python Programming</span>
+            <span class="pill">Data Structures &amp; Algorithms (DSA)</span>
+            <span class="pill">Problem-Solving &amp; Logical Thinking</span>
+            <span class="pill">Basic Backend Development</span>
+            <span class="pill">Git &amp; GitHub</span>
+          </div>
+        </div>
+
+        <div class="glass-card skill-group reveal">
+          <h3>Areas of Expertise &amp; Interest</h3>
+          <div class="pill-group">
+            <span class="pill pill-lime">Artificial Intelligence (AI) &amp; AI Tools</span>
+            <span class="pill pill-lime">Cloud Computing (AWS)</span>
+            <span class="pill pill-lime">Internet of Things (IoT)</span>
+            <span class="pill pill-lime">Embedded Systems</span>
+            <span class="pill pill-lime">Software &amp; Application Development</span>
+          </div>
+        </div>
+
+        <div class="glass-card skill-group reveal">
+          <h3>Additional Skills</h3>
+          <div class="pill-group">
+            <span class="pill">Technical Research &amp; Project Development</span>
+            <span class="pill">Team Collaboration</span>
+            <span class="pill">Continuous Learning</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <footer class="section contact-section" id="contact">
+    <div class="container">
+      <div class="contact-card reveal">
+        <p class="eyebrow">/ Let's Connect</p>
+        <h2 class="contact-heading">
+          Let’s build something<br /><em>meaningful together</em>
+        </h2>
+
+        <div class="contact-layout">
+          <!-- Left: Contact Details -->
+          <div class="contact-grid">
+            <a href="mailto:shineynukatoti08@gmail.com" class="contact-item">
+              <span class="contact-label">Email</span>
+              <span class="contact-value">shineynukatoti08@gmail.com</span>
+            </a>
+
+            <a href="tel:+918790110838" class="contact-item">
+              <span class="contact-label">Phone</span>
+              <span class="contact-value">+91 87901 10838</span>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/shiney-nukatoti-015306327/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-item"
+            >
+              <span class="contact-label">LinkedIn</span>
+              <span class="contact-value">linkedin.com/in/shiney-nukatoti-015306327</span>
+            </a>
+
+            <a
+              href="https://github.com/shineynukatoti15"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-item"
+            >
+              <span class="contact-label">GitHub</span>
+              <span class="contact-value">github.com/shineynukatoti15</span>
+            </a>
+
+            <div class="contact-item">
+              <span class="contact-label">Location</span>
+              <span class="contact-value">Andhra Pradesh, India</span>
+            </div>
+          </div>
+
+          <!-- Right: EmailJS Message Form -->
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <input
+                type="text"
+                name="from_name"
+                placeholder="Your Name"
+                required
+              />
+              <input
+                type="email"
+                name="from_email"
+                placeholder="Your Email"
+                required
+              />
+            </div>
+
+            <input
+              type="text"
+              name="subject"
+              placeholder="Subject"
+              required
+            />
+
+            <textarea
+              name="message"
+              rows="5"
+              placeholder="Write your message here..."
+              required
+            ></textarea>
+
+            <button type="submit" class="btn-lime" id="sendBtn">
+              Send Message →
+            </button>
+
+            <p class="form-status" id="formStatus" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Nukatoti Shiney</span>
+        <span>Built with HTML, CSS &amp; JS</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- EmailJS Browser SDK -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <!-- Main JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
