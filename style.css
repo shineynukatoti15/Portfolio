@@ -833,3 +833,105 @@ code {
     gap: 0.5rem;
   }
 }
+/* =========================================
+   CONTACT FORM (EMAILJS)
+========================================= */
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 2rem;
+  align-items: start;
+  text-align: left;
+  margin-top: 2rem;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.9rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 14px;
+  padding: 0.85rem 1.05rem;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 0.93rem;
+  outline: none;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: var(--lime-1);
+  background: rgba(153, 255, 51, 0.06);
+}
+
+.contact-form textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.btn-lime {
+  background: var(--lime-1);
+  color: #0f1115;
+  border: none;
+  padding: 0.9rem 1.7rem;
+  border-radius: var(--radius-pill);
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  align-self: flex-start;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.btn-lime:hover {
+  transform: translateY(-2px);
+  opacity: 0.92;
+}
+
+.btn-lime:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.form-status {
+  font-size: 0.9rem;
+  min-height: 1.2rem;
+}
+
+.form-status.success {
+  color: var(--lime-1);
+}
+
+.form-status.error {
+  color: #ff6b6b;
+}
+
+@media (max-width: 860px) {
+  .contact-layout,
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .btn-lime {
+    align-self: stretch;
+  }
+}
