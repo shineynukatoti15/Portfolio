@@ -1,7 +1,7 @@
 // 5. EmailJS Contact Form Submission
 const EMAILJS_PUBLIC_KEY = "pVZFNEZ0T7NW5PWfp";
 const EMAILJS_SERVICE_ID = "service_07t6n8k";
-const EMAILJS_TEMPLATE_ID = "template_ofg7ivs"; 
+const EMAILJS_TEMPLATE_ID = "template_81ti2kw"; 
 // 1. Add blur/background to navbar on scroll
 const navbar = document.getElementById("navbar");
 window.addEventListener("scroll", () => {
