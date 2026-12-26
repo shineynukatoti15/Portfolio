@@ -91,9 +91,6 @@ if (revealElements.length > 0 && "IntersectionObserver" in window) {
 }
 
 // 6. EmailJS Contact Form Submission
-const EMAILJS_PUBLIC_KEY = "service_07t6n8k";     // Paste from EmailJS -> Account -> General
-const EMAILJS_SERVICE_ID = "template_81ti2kw";     // Your Gmail Service ID
-const EMAILJS_TEMPLATE_ID = "pVZFNEZ0T7NW5PWfp";   // Paste from EmailJS -> Email Templates
 
 if (typeof emailjs !== "undefined" && EMAILJS_PUBLIC_KEY !== "service_07t6n8k") {
   emailjs.init({ publicKey: EMAILJS_PUBLIC_KEY });
